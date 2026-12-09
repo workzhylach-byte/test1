@@ -564,6 +564,19 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
 /* Equal side columns keep the title centered independently of the calendar. */
 .uc .t{display:grid;grid-template-columns:calc(var(--u)*26) minmax(0,1fr) calc(var(--u)*26);gap:calc(var(--u)*4);padding-inline:calc(var(--u)*10)}
 .uc .t h3{white-space:normal;text-wrap:balance}
+</style><style>
+.advantages{padding:clamp(18px,3vw,44px);border-radius:26px;background:radial-gradient(ellipse at 100% 0%,#334f97,transparent 58%),#15285c}
+.advantages .sec-t{color:white;font-size:clamp(29px,3vw,48px);line-height:1.04;white-space:normal}
+.advantages .advs{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px;padding:0;margin:clamp(18px,2vw,32px) 0 0}
+.advantages .adv{--accent:#a72d3c;--wash:#ffe7e9;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;min-width:0;padding:clamp(16px,2vw,28px)!important;background:#fff;border-radius:16px;color:#17284d;font-size:clamp(22px,1.9vw,32px);line-height:1.15;font-weight:700}
+.advantages .adv:nth-child(2),.advantages .adv:nth-child(5){--accent:#096965;--wash:#d9f4ec}
+.advantages .adv:nth-child(3),.advantages .adv:nth-child(6){--accent:#395eac;--wash:#e4ecff}
+.advantages .adv .ico{box-sizing:border-box;width:58px;height:58px;padding:11px;background:var(--wash);color:var(--accent);border-radius:17px}
+@media(max-width:760px){
+  .advantages .advs{grid-template-columns:1fr;gap:9px}
+  .advantages .adv{flex-direction:row;align-items:center;justify-content:flex-start;padding:14px!important;gap:14px;font-size:clamp(20px,5.3vw,26px)}
+  .advantages .adv .ico{width:50px;height:50px;padding:9px;border-radius:14px}
+}
 </style></head>
 <body>
 
@@ -714,7 +727,7 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
   </div>
 
   <section class="advantages" aria-labelledby="about">
-  <h2 class="hd sec-t" id="about" style="margin:8px 0 0">Наши преимущества</h2>
+  <h2 class="hd sec-t" id="about" style="margin:0">Наши преимущества</h2>
   <div class="advs">
     <div class="adv"><svg class="ico"><use href="#i-cal"/></svg><span>Опыт с 2012 года</span></div>
     <div class="adv"><svg class="ico"><use href="#i-like"/></svg><span>Высокая одобряемость заявок</span></div>
