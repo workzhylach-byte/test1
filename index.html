@@ -558,6 +558,10 @@ html,body{overflow-x:clip;max-width:100%}
 #meta-note{margin:16px clamp(16px,3vw,40px) 6px;padding:10px 14px;border-left:3px solid #8192af;border-radius:4px;background:#f4f7fb;color:#384864;font-size:13px;line-height:1.5}
 a[aria-label="Instagram"]{position:relative}
 a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5px;color:#243452;font:bold 13px sans-serif}
+</style><style>
+/* Equal side columns keep the title centered independently of the calendar. */
+.uc .t{display:grid;grid-template-columns:calc(var(--u)*26) minmax(0,1fr) calc(var(--u)*26);gap:calc(var(--u)*4);padding-inline:calc(var(--u)*10)}
+.uc .t h3{white-space:normal;text-wrap:balance}
 </style></head>
 <body>
 
