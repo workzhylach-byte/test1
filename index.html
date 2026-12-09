@@ -397,7 +397,9 @@ a:hover .ac{transform:translateX(3px)}
 @media (max-width:760px){
   .ab2{grid-template-columns:1fr}
   .abc{grid-template-columns:1fr;gap:14px}
-  .abc .of{min-height:0;aspect-ratio:292/150}
+  .abc{display:flex;flex-direction:column;align-items:stretch}
+  .abc .of{display:block;width:100%;height:auto;min-height:0;aspect-ratio:auto;flex:none}
+  .abc:hover .of{transform:none}
   .abt{padding:0 6px 8px}
   .stats{gap:8px}.st{grid-template-columns:1fr;padding:10px}.st .ico{grid-row:auto;margin-bottom:4px}
   .blg .lap2{width:120px;opacity:.6}
