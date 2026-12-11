@@ -595,8 +595,6 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
 .requisites dl + dl{border-inline-start:1px solid var(--line);padding-inline-start:clamp(12px,1.7vw,24px)}
 .requisites dt{color:#495675;font-size:clamp(12px,1vw,14px)}
 .requisites dd{color:var(--navy);font-size:clamp(13.5px,1.18vw,16px);font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.requisites .account dd{font-size:clamp(15px,1.5vw,21px)}
-.requisites .inline-field{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
 @media(max-width:760px){
   .requisites-grid{grid-template-columns:minmax(0,1fr);gap:9px}
   .requisites dl + dl{border-inline-start:0;padding-inline-start:0;border-block-start:1px solid var(--line);padding-block-start:9px}
@@ -828,11 +826,11 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
     <h2 class="hd sec-t" id="requisites-title">Реквизиты</h2>
     <div class="requisites-grid">
       <dl>
-        <div class="account">
+        <div>
           <dt>Номер счёта</dt>
           <dd>40802810802740001857</dd>
         </div>
-        <div class="inline-field">
+        <div>
           <dt>Валюта</dt>
           <dd>RUR</dd>
         </div>
@@ -842,7 +840,7 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
           <dt>Банк</dt>
           <dd>АО «АЛЬФА-БАНК»</dd>
         </div>
-        <div class="inline-field">
+        <div>
           <dt>БИК</dt>
           <dd>044525593</dd>
         </div>
@@ -856,7 +854,7 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
           <dt>Название</dt>
           <dd>ИКОНОМИДИС НИКОС ГРИГОРЬЕВИЧ (ИП)</dd>
         </div>
-        <div class="inline-field">
+        <div>
           <dt>ИНН</dt>
           <dd>532115328690</dd>
         </div>
