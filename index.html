@@ -583,6 +583,18 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
 .page-sections{display:grid;grid-template-columns:minmax(0,1fr);row-gap:var(--section-gap);padding-block-start:var(--section-gap)}
 .page-sections > *,.page-sections .dcard{margin-block:0}
 .page-sections .country-section > h2,.page-sections .service-section > h2{margin:0 0 var(--heading-gap)}
+.requisites{
+  padding:clamp(16px,2vw,28px);
+  border:1px solid var(--line);
+  border-radius:calc(var(--u)*18);
+  background:linear-gradient(135deg,#f6f9fd,#e9f0fa);
+}
+.requisites .sec-t{margin:0 0 var(--heading-gap);font-size:clamp(22px,2.2vw,32px)}
+.requisites dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(16px,3vw,40px)}
+.requisites dl > div{padding-block-start:10px;border-block-start:1px solid var(--line)}
+.requisites dt{color:#495675;font-size:clamp(13px,1.1vw,16px)}
+.requisites dd{margin-block-start:3px;font-size:clamp(15px,1.35vw,19px);font-weight:600;overflow-wrap:anywhere}
+@media(max-width:760px){.requisites dl{grid-template-columns:minmax(0,1fr)}}
 .ftr#contacts{margin-top:var(--section-gap)!important}
 @media(max-width:760px){.page-sections .ab2{row-gap:var(--section-gap)}}
 </style><style>
@@ -806,6 +818,43 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
       <a href="#" class="pill pill-red">Перейти в блог <svg width="14" height="14" style="width:calc(var(--u)*14);height:calc(var(--u)*14)"><use href="#i-ar"/></svg></a>
     </div>
   </div>
+  <section class="requisites" aria-labelledby="requisites-title">
+    <h2 class="hd sec-t" id="requisites-title">Реквизиты</h2>
+    <dl>
+      <div>
+        <dt>Номер счёта</dt>
+        <dd>40802810802740001857</dd>
+      </div>
+      <div>
+        <dt>Валюта</dt>
+        <dd>RUR</dd>
+      </div>
+      <div>
+        <dt>Название</dt>
+        <dd>ИКОНОМИДИС НИКОС ГРИГОРЬЕВИЧ (ИП)</dd>
+      </div>
+      <div>
+        <dt>ИНН</dt>
+        <dd>532115328690</dd>
+      </div>
+      <div>
+        <dt>Банк</dt>
+        <dd>АО «АЛЬФА-БАНК»</dd>
+      </div>
+      <div>
+        <dt>БИК</dt>
+        <dd>044525593</dd>
+      </div>
+      <div>
+        <dt>Кор. счёт</dt>
+        <dd>30101810200000000593</dd>
+      </div>
+      <div>
+        <dt>Юридический адрес компании</dt>
+        <dd>шоссе Хорошёвское, д. 16, корп./г. Москва</dd>
+      </div>
+    </dl>
+  </section>
 </div>
 </main>
 
