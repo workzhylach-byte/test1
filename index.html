@@ -584,17 +584,31 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
 .page-sections > *,.page-sections .dcard{margin-block:0}
 .page-sections .country-section > h2,.page-sections .service-section > h2{margin:0 0 var(--heading-gap)}
 .requisites{
-  padding:clamp(16px,2vw,28px);
+  padding:clamp(14px,1.55vw,24px);
   border:1px solid var(--line);
-  border-radius:calc(var(--u)*18);
-  background:linear-gradient(135deg,#f6f9fd,#e9f0fa);
+  border-radius:clamp(14px,1.6vw,22px);
+  background:linear-gradient(120deg,#f8faff,#edf3fc);
 }
-.requisites .sec-t{margin:0 0 var(--heading-gap);font-size:clamp(22px,2.2vw,32px)}
-.requisites dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(16px,3vw,40px)}
-.requisites dl > div{padding-block-start:10px;border-block-start:1px solid var(--line)}
-.requisites dt{color:#495675;font-size:clamp(13px,1.1vw,16px)}
-.requisites dd{margin-block-start:3px;font-size:clamp(15px,1.35vw,19px);font-weight:600;overflow-wrap:anywhere}
-@media(max-width:760px){.requisites dl{grid-template-columns:minmax(0,1fr)}}
+.requisites .sec-t{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin:0 0 12px;
+  font-size:clamp(20px,1.9vw,28px);
+  line-height:1.1;
+}
+.requisites .sec-t::before{content:"";width:3px;height:.85em;border-radius:3px;background:var(--red)}
+.requisites-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.35fr);gap:clamp(12px,1.7vw,24px)}
+.requisites dl{display:grid;align-content:start;gap:6px;min-width:0}
+.requisites dl + dl{border-inline-start:1px solid var(--line);padding-inline-start:clamp(12px,1.7vw,24px)}
+.requisites dt{color:#495675;font-size:clamp(12px,1vw,14px)}
+.requisites dd{color:var(--navy);font-size:clamp(13.5px,1.18vw,16px);font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.requisites .account dd{font-size:clamp(15px,1.5vw,21px)}
+.requisites .inline-field{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+@media(max-width:760px){
+  .requisites-grid{grid-template-columns:minmax(0,1fr);gap:9px}
+  .requisites dl + dl{border-inline-start:0;padding-inline-start:0;border-block-start:1px solid var(--line);padding-block-start:9px}
+}
 .ftr#contacts{margin-top:var(--section-gap)!important}
 @media(max-width:760px){.page-sections .ab2{row-gap:var(--section-gap)}}
 </style><style>
@@ -820,40 +834,46 @@ a[aria-label="Instagram"]::after{content:"*";position:absolute;top:-5px;right:-5
   </div>
   <section class="requisites" aria-labelledby="requisites-title">
     <h2 class="hd sec-t" id="requisites-title">Реквизиты</h2>
-    <dl>
-      <div>
-        <dt>Номер счёта</dt>
-        <dd>40802810802740001857</dd>
-      </div>
-      <div>
-        <dt>Валюта</dt>
-        <dd>RUR</dd>
-      </div>
-      <div>
-        <dt>Название</dt>
-        <dd>ИКОНОМИДИС НИКОС ГРИГОРЬЕВИЧ (ИП)</dd>
-      </div>
-      <div>
-        <dt>ИНН</dt>
-        <dd>532115328690</dd>
-      </div>
-      <div>
-        <dt>Банк</dt>
-        <dd>АО «АЛЬФА-БАНК»</dd>
-      </div>
-      <div>
-        <dt>БИК</dt>
-        <dd>044525593</dd>
-      </div>
-      <div>
-        <dt>Кор. счёт</dt>
-        <dd>30101810200000000593</dd>
-      </div>
-      <div>
-        <dt>Юридический адрес компании</dt>
-        <dd>шоссе Хорошёвское, д. 16, корп./г. Москва</dd>
-      </div>
-    </dl>
+    <div class="requisites-grid">
+      <dl>
+        <div class="account">
+          <dt>Номер счёта</dt>
+          <dd>40802810802740001857</dd>
+        </div>
+        <div class="inline-field">
+          <dt>Валюта</dt>
+          <dd>RUR</dd>
+        </div>
+      </dl>
+      <dl>
+        <div>
+          <dt>Банк</dt>
+          <dd>АО «АЛЬФА-БАНК»</dd>
+        </div>
+        <div class="inline-field">
+          <dt>БИК</dt>
+          <dd>044525593</dd>
+        </div>
+        <div>
+          <dt>Кор. счёт</dt>
+          <dd>30101810200000000593</dd>
+        </div>
+      </dl>
+      <dl>
+        <div>
+          <dt>Название</dt>
+          <dd>ИКОНОМИДИС НИКОС ГРИГОРЬЕВИЧ (ИП)</dd>
+        </div>
+        <div class="inline-field">
+          <dt>ИНН</dt>
+          <dd>532115328690</dd>
+        </div>
+        <div>
+          <dt>Юридический адрес компании</dt>
+          <dd>шоссе Хорошёвское, д. 16, корп./г. Москва</dd>
+        </div>
+      </dl>
+    </div>
   </section>
 </div>
 </main>
